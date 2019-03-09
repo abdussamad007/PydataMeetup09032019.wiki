@@ -38,6 +38,7 @@ Cosine similarity
 3. Collapsed Gibbs Sampling - LDA
 LDA-Poster
 Word2Vec
+Ida2vec
 
 Libraries- Sciket,
 Java- Mallet
