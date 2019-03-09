@@ -49,4 +49,8 @@ toy dataset of news
 3.create TF matrix
 4.Train the Model
 Dominant topic
- 
+ Some more reference: 
+https://medium.com/nanonets/topic-modeling-with-lsa-psla-lda-and-lda2vec-555ff65b0b05
+
+chris moody - videos , good to watch
+
