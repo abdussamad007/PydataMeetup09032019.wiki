@@ -59,5 +59,5 @@ chris moody - videos , good to watch
 Founder Member -OpenInterview
 thombrem@gmail.com
 
--- Impression managenement
----
+-- Impression management
+---speech to text API - google ->98% accuracy 
