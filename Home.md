@@ -36,3 +36,16 @@ Cosine similarity
 2. Latent Dirichlet Allocation(LDA)
   k-mean clustaring
 3. Collapsed Gibbs Sampling - LDA
+LDA-Poster
+Word2Vec
+
+Libraries- Sciket,
+Java- Mallet
+spachy library 
+toy dataset of news
+1. Get Dataset
+2. Tokenize it.- it take some time.remove the stop words, , exclude some words, digits, 
+3.create TF matrix
+4.Train the Model
+Dominant topic
+ 
