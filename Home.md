@@ -18,3 +18,21 @@ Bag of words
 Topics-collection of highly corelated words
 Term Frequency - No. of times word appear in a document
 Document Frequency- No. of documents that contains a word.
+
+Topic Modelling - Topic Modelling is a technique to extract the hidden topics from large volumes of text.
+
+Word Representation- TF-IDF
+Topic Frequency
+Natural Language Processing
+Stop Words-
+Lemmatization
+Part of Speech Tagging
+Co-reference Resolution
+
+Three different approaches of topic modelling
+1. Latent Semantic Analysis(LSA)
+Pros and Cons
+Cosine similarity 
+2. Latent Dirichlet Allocation(LDA)
+  k-mean clustaring
+3. Collapsed Gibbs Sampling - LDA
