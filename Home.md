@@ -54,3 +54,10 @@ https://medium.com/nanonets/topic-modeling-with-lsa-psla-lda-and-lda2vec-555ff65
 
 chris moody - videos , good to watch
 -Subhamay Potdar
+----------------------------------------------------
+-Milind K Thombre,
+Founder Member -OpenInterview
+thombrem@gmail.com
+
+-- Impression managenement
+---
